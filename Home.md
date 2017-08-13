@@ -12,6 +12,7 @@ Articles:
 Discussion:
 * https://www.ubnt.com/products/#default
 * https://dbiua.org/
+* https://www.reddit.com/r/HomeNetworking/comments/684u8r/extreme_lte_networking_double_yagi_band_12_video/
 
 Videos:
 * https://youtu.be/PdYHVZoUKP0
