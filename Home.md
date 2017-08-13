@@ -2,6 +2,7 @@ Welcome to the isp-research wiki!
 
 Product links:
 * https://community.ubnt.com/
+* https://www.amazon.com/MOFI4500-4GXeLTE-SIM4-Router-T-Mobile-Verizon-Embedded/dp/B01EY11K40
 
 Articles:
 * https://arstechnica.com/information-technology/2015/11/how-a-group-of-neighbors-created-their-own-internet-service/
@@ -10,3 +11,7 @@ Articles:
 
 Discussion:
 * https://www.ubnt.com/products/#default
+* https://dbiua.org/
+
+Videos:
+* https://youtu.be/PdYHVZoUKP0
