@@ -15,6 +15,7 @@ Discussion:
 
 Videos:
 * https://youtu.be/PdYHVZoUKP0
+* https://www.youtube.com/watch?v=IddB63xWT7A
 
 Tools:
 * http://www.antennasearch.com/sitestart.asp
