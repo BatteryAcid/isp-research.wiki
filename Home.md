@@ -1,6 +1,6 @@
 # Signal Boosting
 Where hard lines are just not available
-https://www.excel-wireless.com/700-mhz-yagi-antenna/698-790-mhz-yagi-antenna-14-dbi1
+
 Discussion:
 * https://www.reddit.com/r/HomeNetworking/comments/684u8r/extreme_lte_networking_double_yagi_band_12_video/
 
