@@ -7,6 +7,8 @@ Discussion:
 Routers:
 * https://www.amazon.com/MOFI4500-4GXeLTE-SIM4-Router-T-Mobile-Verizon-Embedded/dp/B01EY11K40
 
+Frequencies by Provider:
+* https://www.wilsonamplifiers.com/frequencies-by-provider
 
 # WISP 
 Setting up wireless an internet service provider
