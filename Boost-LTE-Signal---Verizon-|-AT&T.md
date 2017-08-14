@@ -1,4 +1,7 @@
 
+- First, call cellular provider and ask them to make adjustments to provider better coverage, sometimes they can tweak it.
+
+
 * 1 x $315: MOFI4500-4GXELTE-SIM4_COMBO - cellular modem + wifi router
     * includes free sim card adapter kit for small micro or nano sim
     * http://mofinetwork.com/index.php?main_page=product_info&products_id=199
