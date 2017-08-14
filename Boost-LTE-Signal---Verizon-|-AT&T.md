@@ -16,3 +16,7 @@
 * 1x - Linco 10ft Studio Stand (+2 misc random wood blocks for mounting)
 * 1x - Unlimited Data SIM Card (T-Mobile)
 * 2x - 4-6ft grounding copper 
+
+
+## Additional Resources
+* http://www.ubersignal.com/cell-phone-signal-booster-for-home
