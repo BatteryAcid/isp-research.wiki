@@ -6,6 +6,7 @@
     * includes free sim card adapter kit for small micro or nano sim
     * http://mofinetwork.com/index.php?main_page=product_info&products_id=199
         * car adapter: http://mofinetwork.com/index.php?main_page=product_info&products_id=184
+    * Read that a gigabit version will be out end of summer 2017
 * 2 x $80: 698-755 MHz Yagi Antenna 16 dBi - n-male connector
     * https://www.excel-wireless.com/700-mhz-yagi-antenna/698-755-mhz-yagi-antenna-16-dbi
 * 2 x $39 or $49: Coaxial LMR400 Cable, connector types: SMA Male to N Male
