@@ -1,14 +1,11 @@
 # Signal Boosting
 Where hard lines are just not available
-
+https://www.excel-wireless.com/700-mhz-yagi-antenna/698-790-mhz-yagi-antenna-14-dbi1
 Discussion:
 * https://www.reddit.com/r/HomeNetworking/comments/684u8r/extreme_lte_networking_double_yagi_band_12_video/
 
 Routers:
 * https://www.amazon.com/MOFI4500-4GXeLTE-SIM4-Router-T-Mobile-Verizon-Embedded/dp/B01EY11K40
-
-Frequencies by Provider:
-* https://www.wilsonamplifiers.com/frequencies-by-provider
 
 # WISP 
 Setting up wireless an internet service provider
@@ -30,4 +27,5 @@ Videos:
 * https://www.youtube.com/watch?v=IddB63xWT7A
 
 # Tools
-* http://www.antennasearch.com/sitestart.asp
+* Find towers nearby: http://www.antennasearch.com/sitestart.asp
+* Frequencies by Provider: https://www.wilsonamplifiers.com/frequencies-by-provider
