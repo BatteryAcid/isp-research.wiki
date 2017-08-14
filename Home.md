@@ -1,4 +1,4 @@
-## Signal Boosting
+# Signal Boosting
 Where hard lines are just not available
 
 Discussion:
@@ -8,7 +8,7 @@ Routers:
 * https://www.amazon.com/MOFI4500-4GXeLTE-SIM4-Router-T-Mobile-Verizon-Embedded/dp/B01EY11K40
 
 
-## WISP 
+# WISP 
 Setting up wireless an internet service provider
 
 Product links:
@@ -27,5 +27,5 @@ Videos:
 * https://youtu.be/PdYHVZoUKP0
 * https://www.youtube.com/watch?v=IddB63xWT7A
 
-## Tools
+# Tools
 * http://www.antennasearch.com/sitestart.asp
