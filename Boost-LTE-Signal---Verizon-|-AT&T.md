@@ -5,7 +5,7 @@
 * 1 x $315: MOFI4500-4GXELTE-SIM4_COMBO - cellular modem + wifi router
     * includes free sim card adapter kit for small micro or nano sim
     * http://mofinetwork.com/index.php?main_page=product_info&products_id=199
-* 2 x $80: 698-755 MHz Yagi Antenna 16 dBi
+* 2 x $80: 698-755 MHz Yagi Antenna 16 dBi - n-male connector
     * https://www.excel-wireless.com/700-mhz-yagi-antenna/698-755-mhz-yagi-antenna-16-dbi
 * 2 x $39 or $49: Coaxial LMR400 Cable, connector types: SMA Male to N Male
     * https://www.amazon.com/SMA-Male-Radio-Antenna-Extension/dp/B00QZEQ5EA/ref=sr_1_3?s=electronics&ie=UTF8&qid=1502680353&sr=1-3&keywords=N+Male+to+SMA+Male+cable
