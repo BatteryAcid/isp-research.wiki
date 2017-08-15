@@ -4,6 +4,8 @@
 **Connection Diagram:**
 * Yagi//N-female -> N-male//N-female -> N-male//SMA-male__cable -> SMA-female//MOFI
 
+[[https://github.com/BatteryAcid/isp-research/blob/master/images/SMA_TNC_N.jpg]]
+
 * 1 x $315: MOFI4500-4GXELTE-SIM4_COMBO - cellular modem + wifi router (30day refund)
     * includes free sim card adapter kit for small micro or nano sim
     * http://mofinetwork.com/index.php?main_page=product_info&products_id=199
