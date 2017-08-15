@@ -65,7 +65,7 @@ Total: `$TBD`
 ***
 
 # Connection Diagram
-* Yagi//N-female -> N-male//N-female -> N-male//SMA-male__cable -> SMA-female//MOFI
+* Yagi//N-female -> N-male//N-female_surge -> N-male//SMA-male__cable -> SMA-female//MOFI
 
 Connector types:
 
