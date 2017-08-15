@@ -1,12 +1,13 @@
-
-- First, call cellular provider and ask them to make adjustments to provider better coverage, sometimes they can tweak it.
-
 # ToC
+> * [Intro](#intro)
 > * [Part List](#part-list)
 >     * [Return Policies](#return-policies)
 > * [Connection Diagram](#connection-diagram)
 > * [Antenna Selection Discussion](#antenna-selection-discussion)
 > * [Additional Resources](#additional-resources)
+
+# Intro
+- First, call cellular provider and ask them to make adjustments to provider better coverage, sometimes they can tweak it.
 
 # Part List
 
