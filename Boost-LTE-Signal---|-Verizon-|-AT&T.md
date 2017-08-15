@@ -4,6 +4,7 @@ How to find best signal strength?
 > * [Intro](#intro)
 > * [Part List](#part-list)
 >     * [Return Policies](#return-policies)
+> * [Installation](#installation)
 > * [Connection Diagram](#connection-diagram)
 > * [Antenna Selection Discussion](#antenna-selection-discussion)
 > * [Additional Resources](#additional-resources)
@@ -54,6 +55,12 @@ Total: `$TBD`
 ### Return Policies
 * MOFI: 30 day refund 
 * Excel Wireless: 14 day return policy no questions asked
+
+***
+
+# Installation
+- It is my understanding that because we are trying to capture Verizon LTE, that a MIMO configuration is best.
+[[]]
 
 ***
 
