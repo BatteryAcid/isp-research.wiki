@@ -76,3 +76,5 @@ Sources:
 * http://www.ubersignal.com/cell-phone-signal-booster-for-home
 * https://www.youtube.com/watch?v=IddB63xWT7A
 * https://www.reddit.com/r/HomeNetworking/comments/684u8r/extreme_lte_networking_double_yagi_band_12_video/
+* Find towers nearby: http://www.antennasearch.com/sitestart.asp
+* Frequencies by Provider: https://www.wilsonamplifiers.com/frequencies-by-provider
