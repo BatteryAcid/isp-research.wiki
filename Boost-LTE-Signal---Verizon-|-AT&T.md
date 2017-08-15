@@ -4,9 +4,9 @@
 # ToC
 > * [Part List](#part-list)
 >     * [Return Policies](#return-policies)
-> * [Connection Diagram](#Connection-Diagram)
-> * [Antenna Selection Discussion](#Antenna-Selection-Discussion)
-> * [Additional Resources](#Additional-Resources)
+> * [Connection Diagram](#connection-diagram)
+> * [Antenna Selection Discussion](#antenna-selection-discussion)
+> * [Additional Resources](#additional-resources)
 
 # Part List
 
