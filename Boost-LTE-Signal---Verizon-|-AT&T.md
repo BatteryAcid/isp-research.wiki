@@ -35,7 +35,8 @@
 * Yagi//N-female -> N-male//N-female -> N-male//SMA-male__cable -> SMA-female//MOFI
 
 Connector types:
-> [[https://github.com/BatteryAcid/isp-research/blob/master/images/connectors.jpg]]
+
+[[https://github.com/BatteryAcid/isp-research/blob/master/images/connectors.jpg]]
 
 ***
 
