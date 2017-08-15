@@ -3,7 +3,7 @@
 
 # ToC
 > * [Part List](#part-list)
->     * [Return Policies](#Return-Policies)
+>     * [Return Policies](#return-policies)
 > * [Connection Diagram](#Connection-Diagram)
 > * [Antenna Selection Discussion](#Antenna-Selection-Discussion)
 > * [Additional Resources](#Additional-Resources)
