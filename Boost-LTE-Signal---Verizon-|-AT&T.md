@@ -63,7 +63,7 @@ Connector types:
 ***
 
 # Antenna Selection Discussion
-* It appears for a closer/hilly area, a lower dBi gain would be better.
+* It appears for a closer/hilly area, a lower dBi gain (12-14) would be better.
 * Using a higher gain like 16dBi would be better for a greater distance with good line of sight.
 
 Sources:
