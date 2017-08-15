@@ -60,7 +60,7 @@ Total: `$TBD`
 
 # Installation
 - It is my understanding that because we are trying to capture Verizon LTE, that a MIMO configuration is best.
-[[]]
+[[https://github.com/BatteryAcid/isp-research/blob/master/images/mimo.jpg]]
 
 ***
 
