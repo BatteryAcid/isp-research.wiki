@@ -1,10 +1,7 @@
 
 - First, call cellular provider and ask them to make adjustments to provider better coverage, sometimes they can tweak it.
 
-**Connection Diagram:**
-* Yagi//N-female -> N-male//N-female -> N-male//SMA-male__cable -> SMA-female//MOFI
-
-[[https://github.com/BatteryAcid/isp-research/blob/master/images/SMA_TNC_N.jpg]]
+# Part List
 
 * 1 x $315: MOFI4500-4GXELTE-SIM4_COMBO - cellular modem + wifi router (30day refund)
     * includes free sim card adapter kit for small micro or nano sim
@@ -28,6 +25,11 @@
 * 1x - Linco 10ft Studio Stand (+2 misc random wood blocks for mounting)
 * 1x - Unlimited Data SIM Card (T-Mobile)
 * 2x - 4-6ft grounding copper 
+
+# Connection Diagram
+* Yagi//N-female -> N-male//N-female -> N-male//SMA-male__cable -> SMA-female//MOFI
+
+[[https://github.com/BatteryAcid/isp-research/blob/master/images/SMA_TNC_N.jpg]]
 
 ## Antenna Selection Discussion
 * It appears for a closer/hilly area, a lower dBi gain would be better.
