@@ -27,6 +27,14 @@
 * 1x - Unlimited Data SIM Card (T-Mobile)
 * 2x - 4-6ft grounding copper 
 
+## Antenna Selection Discussion
+* It appears for a closer/hilly area, a lower dBi gain would be better.
+* Using a higher gain like 16dBi would be better for a greater distance with good line of sight.
+
+Sources:
+* https://www.telcoantennas.com.au/site/category/products/home-office/outdoor
+* https://www.telcoantennas.com.au/site/what-antenna-do-i-need
+
 ### Excel Wireless
 * 14 day return policy no questions asked
 
