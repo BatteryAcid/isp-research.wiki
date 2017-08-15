@@ -47,5 +47,7 @@ Sources:
 * https://www.telcoantennas.com.au/site/category/products/home-office/outdoor
 * https://www.telcoantennas.com.au/site/what-antenna-do-i-need
 
+***
+
 # Additional Resources
 * http://www.ubersignal.com/cell-phone-signal-booster-for-home
