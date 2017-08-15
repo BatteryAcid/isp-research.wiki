@@ -35,7 +35,7 @@ How to find best signal strength?
 
 * 2 x $25: Gas Tube Lightning Surge Protector (N-female to N-male bulkhead) (0-3 GHz) (90V)
     * https://www.excel-wireless.com/0-3ghz-gas-tube-surge-protectors/gas-tube-lightning-surge-protector
-        * Called Excel Wireless and they recommended the 90V rated ones over the 50 Ohm ones b/c they usually blow at around 230V
+        * Called Excel Wireless and they recommended the 90V rated ones over the 50 Ohm ones b/c they are rated to  blow at around 230V
 
 * 2 x $TBD: 4-6ft grounding copper 
 
