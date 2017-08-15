@@ -15,20 +15,21 @@ How to find best signal strength?
 # Part List
 
 * 1 x $315: MOFI4500-4GXELTE-SIM4_COMBO - cellular modem + wifi router
+    * (ordered) https://www.amazon.com/gp/product/B01EY11K40/ref=od_aui_detailpages00?ie=UTF8&psc=1 
     * http://mofinetwork.com/index.php?main_page=product_info&products_id=199
         * car adapter: http://mofinetwork.com/index.php?main_page=product_info&products_id=184
         * includes free sim card adapter kit for small micro or nano sim
         * Read that a gigabit version will be out end of summer 2017
 
 * 2 x $30: Altelix Directional Antenna 50Ohm 698-2700MHz 12 dBi
-    * https://www.amazon.com/Altelix-Periodic-Directional-698-2700MHz-Connector/dp/B0747T55NP/ref=nav_signin?ie=UTF8&qid=1502766257&sr=8-1-fkmr1&keywords=12+dBi+700mhz+yagi&
+    * (ordered) https://www.amazon.com/Altelix-Periodic-Directional-698-2700MHz-Connector/dp/B0747T55NP/ref=nav_signin?ie=UTF8&qid=1502766257&sr=8-1-fkmr1&keywords=12+dBi+700mhz+yagi&
     * or for a greater distance you can use the following:
         * [see discussion below](#Antenna-Selection-Discussion)
         * 2 x $80: 698-755 MHz Yagi Antenna 16 dBi
         * https://www.excel-wireless.com/700-mhz-yagi-antenna/698-755-mhz-yagi-antenna-16-dbi
 
 * 2 x $39 or $49: Coaxial LMR400 Cable, connector types: SMA Male to N Male 25ft
-    * https://www.amazon.com/LMR-400-Times-Microwave-Digital-Connectors/dp/B00H9II93Q/ref=sr_1_1?s=aht&ie=UTF8&qid=1502816014&sr=1-1&keywords=N+Male+to+SMA+Male+cable+lmr400&refinements=p_n_feature_keywords_four_browse-bin%3A7800973011
+    * (ordered) https://www.amazon.com/LMR-400-Times-Microwave-Digital-Connectors/dp/B00H9II93Q/ref=sr_1_1?s=aht&ie=UTF8&qid=1502816014&sr=1-1&keywords=N+Male+to+SMA+Male+cable+lmr400&refinements=p_n_feature_keywords_four_browse-bin%3A7800973011
     * https://www.amazon.com/SMA-Male-Radio-Antenna-Extension/dp/B00QZEQ5EA/ref=sr_1_3?s=electronics&ie=UTF8&qid=1502680353&sr=1-3&keywords=N+Male+to+SMA+Male+cable
     * https://www.excel-wireless.com/n-male-to-sma-male-lmr400-cable-assemblies/n-male-to-sma-male-lmr400-jumper-25-feet
 
