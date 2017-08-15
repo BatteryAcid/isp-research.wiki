@@ -28,6 +28,7 @@ How to find best signal strength?
         * https://www.excel-wireless.com/700-mhz-yagi-antenna/698-755-mhz-yagi-antenna-16-dbi
 
 * 2 x $39 or $49: Coaxial LMR400 Cable, connector types: SMA Male to N Male 25ft
+    * https://www.amazon.com/LMR-400-Times-Microwave-Digital-Connectors/dp/B00H9II93Q/ref=sr_1_1?s=aht&ie=UTF8&qid=1502816014&sr=1-1&keywords=N+Male+to+SMA+Male+cable+lmr400&refinements=p_n_feature_keywords_four_browse-bin%3A7800973011
     * https://www.amazon.com/SMA-Male-Radio-Antenna-Extension/dp/B00QZEQ5EA/ref=sr_1_3?s=electronics&ie=UTF8&qid=1502680353&sr=1-3&keywords=N+Male+to+SMA+Male+cable
     * https://www.excel-wireless.com/n-male-to-sma-male-lmr400-cable-assemblies/n-male-to-sma-male-lmr400-jumper-25-feet
 
