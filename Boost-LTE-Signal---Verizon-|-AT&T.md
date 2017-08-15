@@ -32,10 +32,20 @@
     * https://www.excel-wireless.com/0-3ghz-gas-tube-surge-protectors/gas-tube-lightning-surge-protector
         * Called Excel Wireless and they recommended the 90V rated ones over the 50 Ohm ones b/c they usually blow at around 230V
 
+* 2 x $TBD: 4-6ft grounding copper 
+
+Total: `$500.00`
+
+### Additional Costs
+* 1 x - $80/mo: Unlimited Data SIM Card (Verizon)
+
+Total: `$80.00/mo`
+
+### Optional
 * 2x - Alfa 2.4ghz WiFi SMA Antenna (9dBi)
 * 1x - Linco 10ft Studio Stand (+2 misc random wood blocks for mounting)
-* 1x - Unlimited Data SIM Card (T-Mobile)
-* 2x - 4-6ft grounding copper 
+
+Total: `$TBD`
 
 ### Return Policies
 * MOFI: 30 day refund 
