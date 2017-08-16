@@ -38,7 +38,7 @@ How to find best signal strength?
         * Called Excel Wireless and they recommended the 90V rated ones over the 50 Ohm ones b/c they are rated to  blow at around 230V
     * http://www.balticnetworks.com/laird-sp3-bfm-gas-discharge-surge-protector.html
 
-* 100ft x $29: grounding 10 gauge copper-wire to ground both surge protectors (can use less if needed):
+* 1 x $29: 100ft grounding 10 gauge copper-wire to ground both surge protectors (can use less if needed):
     * https://www.amazon.com/WRGND100-Copper-Ground-Wire-Gauge/dp/B008OILG5I/ref=pd_sim_23_8?_encoding=UTF8&pd_rd_i=B008OILG5I&pd_rd_r=BYEB8BRA84AS736WFPZ2&pd_rd_w=EpAVG&pd_rd_wg=PNUMj&psc=1&refRID=BYEB8BRA84AS736WFPZ2
 
 * 1 x $13: 4-6ft grounding copper rod (should include clamp):
