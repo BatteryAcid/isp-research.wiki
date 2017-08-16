@@ -44,7 +44,8 @@ How to find best signal strength?
 * 1 x $13: 4-6ft grounding copper rod (should include clamp):
     * https://www.amazon.com/Skywalker-Signature-Ground-Rod-4ft/dp/B009OMMRMO/ref=pd_sbs_23_4?_encoding=UTF8&pd_rd_i=B009OMMRMO&pd_rd_r=WWT0AFYV9HAGEBXPBR77&pd_rd_w=eMySS&pd_rd_wg=781KX&psc=1&refRID=WWT0AFYV9HAGEBXPBR77
 
-* 2 x $TBD: Mounting Brackets
+* 2 x $TBD: Mounting Mast - yagi mast diameter: 1.2 - 2.0 Inches (30-50 mm)
+    * tbd
 
 Total: `$500.00`
 
