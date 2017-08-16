@@ -96,3 +96,4 @@ Sources:
 * https://www.reddit.com/r/HomeNetworking/comments/684u8r/extreme_lte_networking_double_yagi_band_12_video/
 * Find towers nearby: http://www.antennasearch.com/sitestart.asp
 * Frequencies by Provider: https://www.wilsonamplifiers.com/frequencies-by-provider
+* https://commotionwireless.net/docs/build/grounding-lightning-protection/
