@@ -55,9 +55,10 @@ Total: `$542.00`
 Total: `$80.00/mo`
 
 ### Optional
-* 2x - Alfa 2.4ghz WiFi SMA Antenna (9dBi)
+* 2 x $10 - Alfa 2.4ghz WiFi SMA Antenna (9dBi) - to improve wifi broadcast signal
+    * https://www.amazon.com/Alfa-Booster-OMNI-Directional-High-Gain-Adapters/dp/B002MUU6L4/ref=pd_sbs_23_3?_encoding=UTF8&pd_rd_i=B002MUU6L4&pd_rd_r=BA5X0D1D0JGTWGTFJDB8&pd_rd_w=01DU3&pd_rd_wg=HSCZ0&psc=1&refRID=BA5X0D1D0JGTWGTFJDB8
 
-Total: `$TBD`
+Total: `$20`
 
 ### Return Policies
 * MOFI: 30 day refund 
