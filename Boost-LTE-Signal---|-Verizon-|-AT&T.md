@@ -41,7 +41,7 @@ How to find best signal strength?
 * 100ft x $29: grounding 10 gauge copper-wire to ground both surge protectors (can use less if needed):
     * https://www.amazon.com/WRGND100-Copper-Ground-Wire-Gauge/dp/B008OILG5I/ref=pd_sim_23_8?_encoding=UTF8&pd_rd_i=B008OILG5I&pd_rd_r=BYEB8BRA84AS736WFPZ2&pd_rd_w=EpAVG&pd_rd_wg=PNUMj&psc=1&refRID=BYEB8BRA84AS736WFPZ2
 
-* 1 x $13: 4-6ft grounding copper rod:
+* 1 x $13: 4-6ft grounding copper rod (should include clamp):
     * https://www.amazon.com/Skywalker-Signature-Ground-Rod-4ft/dp/B009OMMRMO/ref=pd_sbs_23_4?_encoding=UTF8&pd_rd_i=B009OMMRMO&pd_rd_r=WWT0AFYV9HAGEBXPBR77&pd_rd_w=eMySS&pd_rd_wg=781KX&psc=1&refRID=WWT0AFYV9HAGEBXPBR77
 
 * 2 x $TBD: Mounting Brackets
