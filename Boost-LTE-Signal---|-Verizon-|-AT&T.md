@@ -47,7 +47,7 @@ How to find best signal strength?
 * 2 x $TBD: Mounting Mast - yagi mast diameter: 1.2 - 2.0 Inches (30-50 mm)
     * tbd
 
-Total: `$500.00`
+Total: `$542.00`
 
 ### Additional Costs
 * 1 x - $80/mo: Unlimited Data SIM Card (Verizon)
