@@ -46,7 +46,8 @@ How to find best signal strength?
     * https://www.amazon.com/Skywalker-Signature-Ground-Rod-4ft/dp/B009OMMRMO/ref=pd_sbs_23_4?_encoding=UTF8&pd_rd_i=B009OMMRMO&pd_rd_r=WWT0AFYV9HAGEBXPBR77&pd_rd_w=eMySS&pd_rd_wg=781KX&psc=1&refRID=WWT0AFYV9HAGEBXPBR77
 
 * 1 x $TBD: Mounting Mast - yagi mast diameter: 1.2 - 2.0 Inches (30-50 mm)
-    * tbd
+    * Options/Ideas
+        * http://www.homedepot.com/p/Everbilt-96-in-x-1-5-16-in-Heavy-Duty-White-Closet-Pole-HD-0015-8WT/205561108
 
 Total: `$542.00`
 
