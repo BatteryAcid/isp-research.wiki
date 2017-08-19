@@ -34,7 +34,7 @@ How to find best signal strength?
     * https://www.excel-wireless.com/n-male-to-sma-male-lmr400-cable-assemblies/n-male-to-sma-male-lmr400-jumper-25-feet
 
 * 2 x $25: Gas Tube Lightning Surge Protector (N-female to N-male bulkhead) (0-3 GHz) (90V)
-    * https://www.excel-wireless.com/0-3ghz-gas-tube-surge-protectors/gas-tube-lightning-surge-protector
+    * (ordered) https://www.excel-wireless.com/0-3ghz-gas-tube-surge-protectors/gas-tube-lightning-surge-protector
         * Called Excel Wireless and they recommended the 90V rated ones over the 50 Ohm ones b/c they are rated to  blow at around 230V
     * http://www.balticnetworks.com/laird-sp3-bfm-gas-discharge-surge-protector.html
 
